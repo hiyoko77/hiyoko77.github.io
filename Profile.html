@@ -1,0 +1,190 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROFILE | Higashiyama Portfolio</title>
+<meta name="description" content="東山皓亮（ひがしやまこうすけ）の作品ページです。">
+
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+<link rel="stylesheet" href="style.css">
+
+
+
+</head>
+<body id="profile">
+<header class="menu">
+				<div id="top2">
+						<a href="index.html"><img src="images/rogo/自分のLOGO syuu.png" alt="ページのロゴ"></a>
+										<h1>PROFILE</h1>
+				</div>
+		
+				<div id="drawer_toggle">
+					<span></span>
+		
+
+				</div>
+					<nav id="yoko1">
+						<ul>
+							<li><a href="index.html">TOP</a></li>
+							<li><a href="Profile.html">PROFILE</a></li>
+							<li><a href="gallery.html">GALLERY</a></li>
+							<li><a href="contact.html">CONTACT</a></li>
+						</ul>
+					</nav>
+
+					<nav id="yoko2">
+						<ul id="rp_list">
+							<li><a href="index.html">TOP</a></li>
+							<li><a href="Profile.html">PROFILE</a></li>
+							<li><a href="gallery.html">GALLERY</a></li>
+							<li><a href="contact.html">CONTACT</a></li>
+						</ul>
+					</nav>
+
+</header>
+
+<main>
+		<div id="topga">
+					<div class="movie_miku">
+							<video autoplay muted src="images/chara/mikunohi2023 投稿用.mp4"></video>
+
+					</div>
+				<!-- <div class="fade">
+
+							<div>
+								<a href="#"><img src="images/chara/mesi.png" alt="トップ画1"></a>
+							</div>
+							<div>
+								<a href="#"><img src="images/chara/slide2.png" alt="トップ画2"></a>
+							</div>
+							<div>
+								<a href="#"><img src="images/chara/slide3.png" alt="トップ画3"></a>
+							</div>
+							<div>
+								<a href="#"><img src="images/chara/slide4.png" alt="トップ画4"></a>
+							</div>
+
+
+				</div> -->
+
+		</div>
+	<h2 class="head-border">PROFILE</h2>
+		<section class="sec1">
+
+				<div id="prof">
+						<div id="prof_img">
+
+							<img src="images/chara/あばた.png" alt="">
+						</div>
+
+						<div id="prof_p">
+									<p>青森県出身の35歳です。</p>
+									<p>20代終わり頃までの人生で、特に「コレ！」というような打ち込めるものに出会えませんでした。</p><br>
+									<p>2020年の感染症流行時に実家に帰省し引きこもり、おうち時間ならぬ自由時間の間に独学でイラストを学びました。</p><br>
+
+									<p>あまり許された事ではないかと思いますが、自宅にいる間、<br>とても貴重な経験をさせていただく事もあり、良い経験だったと今では思います。</p>
+						</div>
+
+						<div id="kara">
+
+						</div>
+
+
+				</div>
+
+
+						<h2 class="head-border">主な経験</h2>
+
+							<div class="prof_list">
+
+
+									<ul>
+										<li>小学館漫画賞　cheese！にて初の下位賞受賞</li>
+										<li>講談社マガジンエッジ　編集者様が担当に付いていただく。</li>
+										<li>自身のイラストのオリジナルコンテンツにて100いいねいただく。</li>
+										<li>WEBクリエイター能力認定試験　エキスパート　合格</li>
+										<li>Adobe Certified Professional Photoshop 2023 合格</li>
+									</ul>
+									
+							</div>
+
+							<div class="prof_last">
+								<br><p>10代・20代の頃に努力すべきことを今必死になって学ぶ日々です。</p><br>
+								<br><p>日商簿記3級合格と普通自動車免許MT取得もしました。</p><br>
+								<br><p>日々、学ぶべきこと・学びたいことを模索しながら生きています。</p><br>
+								<br><p>何卒よろしくお願い申し上げます。</p><br>
+								</div>
+		</section>
+
+
+
+
+
+</main>
+
+<footer class="sita">
+
+		<nav id="yoko2">
+			<ul>
+							<li><a href="index.html">TOP</a></li>
+							<li><a href="Profile.html">PROFILE</a></li>
+							<li><a href="gallery.html">GALLERY</a></li>
+							<li><a href="contact.html">CONTACT</a></li>
+			</ul>
+		</nav>
+
+	<p>&copy;Higashiyama all rights reserved.</p>
+	
+</footer>
+<!--java scropt CDN-->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+<!--SLICK CDN-->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+
+
+<script>
+	$(".fade").slick({
+  infinite: true,
+  speed: 1000,
+arrows: false,
+autoplay: true,
+  fade: true,
+  cssEase: 'linear'
+
+});
+	
+
+$(function(){
+                    $("#drawer_toggle").click(function(){
+                            $(this).toggleClass("open");
+                            $("#yoko2").slideToggle();
+    
+                    });
+    
+            });
+
+
+
+
+
+
+
+
+
+
+</script>
+
+
+
+
+</body>
+
+
+
+
+
+</html>

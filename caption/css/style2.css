@@ -1,0 +1,84 @@
+﻿@charset "UTF-8";
+*{
+	color: #ffffff;
+}
+
+h1{
+	text-align: center;
+}
+
+
+.page{
+	display: flex;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.ga img{
+	margin-top: 76px;
+	padding-right: 20px;
+	margin-left: auto;
+	margin-right: auto;
+	width: 1200px;
+	height: auto;
+}
+
+
+.cap{
+	text-align: center;
+
+}
+
+table th{
+		background-image: url(../../images/テクスチャ素材/傷.jpg);
+	background-color: rgba(30,50,150,0.4);
+	background-blend-mode:screen;
+	background-repeat: repeaty;
+	background-size: cover;
+	z-index: 0;
+}
+
+table th, table td{
+	padding: 10px;
+	border: 1px solid #ffffff;
+	font-size: 20px;
+}
+
+table td{
+	background-color: rgba(47, 43, 100, 0.5);
+}
+
+table{
+	margin-left: auto;
+	margin-right: auto;
+	width: 70%;
+	height: 50%;
+	border-collapse: collapse;
+}
+
+body{
+	background-image: url(../../images/テクスチャ素材/板金.jpg);
+	background-color: rgba(28,40,85,0.5);
+	background-blend-mode:multiply;
+	z-index: 1;
+}
+
+@media(max-width: 1700px){
+
+	.page{
+		flex-direction: column-reverse;
+	}
+
+	.ga img{
+		margin-top: 76px;
+		padding-right: 0px;
+		margin-left: auto;
+		margin-right: auto;
+		width: 100%;
+		height: auto;
+	}
+	
+
+
+
+}

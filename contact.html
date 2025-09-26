@@ -1,0 +1,206 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CONTACT | Higashiyama Portfolio</title>
+<meta name="description" content="東山皓亮（ひがしやまこうすけ）の作品ページです。">
+
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+<link rel="stylesheet" href="style.css">
+
+
+
+</head>
+<body id="contact">
+<header class="menu">
+				<div id="top2">
+						<a href="index.html"><img src="images/rogo/自分のLOGO syuu.png" alt="ページのロゴ"></a>
+										<h1>CONTACT</h1>
+				</div>
+		
+
+				<div id="drawer_toggle">
+					<span></span>
+		
+
+				</div>
+
+
+				<nav id="yoko1">
+					<ul>
+						<li><a href="index.html">TOP</a></li>
+						<li><a href="Profile.html">PROFILE</a></li>
+						<li><a href="gallery.html">GALLERY</a></li>
+						<li><a href="contact.html">CONTACT</a></li>
+					</ul>
+				</nav>
+
+				<nav id="yoko2">
+					<ul id="rp_list">
+						<li><a href="index.html">TOP</a></li>
+						<li><a href="Profile.html">PROFILE</a></li>
+						<li><a href="gallery.html">GALLERY</a></li>
+						<li><a href="contact.html">CONTACT</a></li>
+					</ul>
+				</nav>
+
+</header>
+
+<main>
+		<div id="topga">
+
+				<img src="images/chara/contact header.png" alt="コンタクトのトップ画">
+
+		</div>
+	<h2 class="head-border">FORM</h2>
+
+	<div class="container">
+		<div class="columns">
+		  <div id="form">
+			<form action="https://api.staticforms.xyz/submit" method="post" id="staticform">
+			  <!-- Replace with your StaticForms accessKey -->
+			  <input type="hidden" name="accessKey" value="e662b250-b6ef-459e-a7e9-d369012a6256">
+			  <input type="hidden" name="subject" value="Test from jsfiddle">
+
+
+			  <div class="field">
+				<p><label class="label">お名前（企業様、依頼者様）</label></p>
+				<div class="control">
+				  <input class="input" type="text" name="name" placeholder="Enter Your Name" required>
+				</div>
+			  </div>
+
+
+			  <div class="field">
+				<p><label class="label">メールアドレス</label></p>
+				<div class="control">
+				  <input class="input" type="email" name="email" placeholder="Enter Your Email" required>
+				</div>
+			  </div>
+
+
+
+			  <div class="field">
+					<p><label>内容<br>
+						<select name="">
+							<option  value="0">面接の結果</option>
+								<option value="1">ご依頼</option>
+								<option value="2">その他の連絡</option></label></p>
+						</select>
+			  </div>
+
+
+
+			  <div class="field">
+				<p><label class="label">その他のお問い合わせ　評価　感想など</label></p>
+				<div class="control">
+				  <textarea class="textarea" name="message" placeholder="Enter Your Message" required></textarea>
+				</div>
+			  </div>
+			<button id="primary" type="Submit">送信</button>
+			</form>
+		  </div>
+		</div>
+	  </div>
+
+						
+				</form>
+
+						<div id="kara">
+
+
+									<br><p>ご覧いただきありがとうございました。</p><br>
+				
+								</div>
+
+
+
+
+
+
+</main>
+
+<footer class="sita">
+
+		<nav id="yoko2">
+			<ul>
+							<li><a href="index.html">TOP</a></li>
+							<li><a href="Profile.html">PROFILE</a></li>
+							<li><a href="gallery.html">GALLERY</a></li>
+							<li><a href="contact.html">CONTACT</a></li>
+			</ul>
+		</nav>
+
+	<p>&copy;Higashiyama all rights reserved.</p>
+	
+</footer>
+<!--java scropt CDN-->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+<!--SLICK CDN-->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+
+<script>
+
+		// const mail = addEventListener('click' , window.alert('ありがとうございました！'))
+	const btn = document.querySelector('#primary');
+
+	btn.addEventListener('click', () => {
+
+		window.alert('ありがとうございました！');
+
+	} );
+
+	
+
+
+	$(function(){
+                    $("#drawer_toggle").click(function(){
+                            $(this).toggleClass("open");
+                            $("#yoko2").slideToggle();
+    
+                    });
+    
+            });
+
+
+
+			$("#staticform").submit(function(event) {
+  event.preventDefault();
+  $.ajax({
+    url: 'https://api.staticforms.xyz/submit', // url where to submit the request
+    type: "post", // type of action POST || GET
+    dataType: 'json', // data type
+    data: $("#staticform").serialize(), // post data || get data
+    success: function(result) {
+      // you can see the result from the console
+      // tab of the developer tools
+      alert(JSON.parse(result));
+    },
+    error: function(xhr, resp, text) {
+      alert(xhr, resp, text);
+    }
+  })
+});
+
+
+
+
+
+
+
+</script>
+
+
+
+
+</body>
+
+
+
+
+
+</html>
